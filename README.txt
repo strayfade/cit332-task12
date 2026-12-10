@@ -17,3 +17,10 @@ primary database. I would say that the hardest part of this
 assignment was just the setup and PHP syntax - XAMPP was
 initially having some permission issues on Windows and the default
 development port was colliding with some other applications I run.
+
+Running instructions:
+- Set up the user_auth database in the same way that the 
+instructions say to, and create a user to test with.
+- Move the login_project folder into the XAMPP installation 
+directory (...xampp\htdocs\login_project) and start XAMPP.
+- The application will be hosted on port 80.
